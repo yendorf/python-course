@@ -1,0 +1,25 @@
+# Python course — dependencies for lessons 6–14
+# Use with: python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+
+# Core (Lesson 6+, 9)
+setuptools>=61
+wheel
+
+# Config (Lesson 10)
+pydantic>=2.0
+pydantic-settings>=2.0
+
+# Testing (Lesson 7)
+pytest>=7.0
+pytest-asyncio>=0.21
+
+# Async HTTP (Lesson 8, 13)
+httpx>=0.24
+
+# Web API (Lesson 13)
+fastapi>=0.104
+uvicorn[standard]>=0.24
+
+# Optional: type checking and formatting (referenced in lessons)
+# mypy>=1.0
+# ruff>=0.1
